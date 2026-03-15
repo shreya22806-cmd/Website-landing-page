@@ -1,0 +1,19 @@
+body{
+    margin: 0px;
+    padding-top: 80px;
+    padding-left: 96px;
+    padding-right: 24px;
+    background-color: rgb(255, 251, 251);
+    font-family: Roboto, Arial;
+    transition: all 3s;
+}
+p{
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+@media(min-width: 1125px){
+    body{
+        padding-left: 220px;
+    }
+}
